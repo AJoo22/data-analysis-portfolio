@@ -1,0 +1,537 @@
+Date opé.;Date valeur;Libellé des opérations;Débit;Crédit
+9.07;9.07;Carte X1234 Pharmacy D;289.52;0
+9.07;9.07;Virement Web Contact C;393.22;0
+11.07;11.07;Carte X1234 Electronics Store G;415.50;0
+11.07;11.07;Carte X1234 Retail Store A;149.96;0
+11.07;12.07;Prlv Telecom Provider Mandat;232.67;0
+12.07;12.07;Carte X1234 Electronics Store G;370.53;0
+12.07;12.07;Carte X1234 Pharmacy D;384.05;0
+13.07;13.07;Versement Agency Deposit;297.36;0
+14.07;14.07;Virement Web Contact C;231.78;0
+15.07;15.07;Carte X1234 Pharmacy D;342.24;0
+15.07;15.07;Carte X1234 Electronics Store G;238.86;0
+15.07;15.07;Prlv Telecom Provider Mandat;142.39;0
+16.07;16.07;Carte X1234 Transport Ticket H;107.82;0
+17.07;17.07;Carte X1234 Grocery Market B;348.54;0
+17.07;17.07;Carte X1234 Telecom Provider E;421.12;0
+18.07;18.07;Carte X1234 Coffee Shop F;405.40;0
+18.07;18.07;Carte X1234 Telecom Provider E;352.04;0
+22.07;23.07;Prlv Utility Provider Mandat;432.87;0
+22.07;22.07;Carte X1234 Electronics Store G;159.04;0
+22.07;22.07;Carte X1234 Pharmacy D;42.23;0
+22.07;22.07;Versement Agency Deposit;84.16;0
+26.07;26.07;Carte X1234 Electronics Store G;284.81;0
+29.07;29.07;Carte X1234 Pharmacy D;351.37;0
+29.07;29.07;Carte X1234 Retail Store A;47.67;0
+29.07;29.07;Carte X1234 Transport Ticket H;231.80;0
+29.07;29.07;Carte X1234 Telecom Provider E;158.61;0
+29.07;29.07;Carte X1234 Electronics Store G;375.46;0
+29.07;29.07;Carte X1234 Coffee Shop F;106.15;0
+29.07;29.07;Carte X1234 Grocery Market B;146.74;0
+29.07;29.07;Carte X1234 Transport Ticket H;445.46;0
+29.07;29.07;Carte X1234 Coffee Shop F;321.96;0
+29.07;29.07;Carte X1234 Transport Ticket H;220.79;0
+30.07;30.07;Carte X1234 Online Shop C;275.68;0
+30.07;30.07;Carte X1234 Grocery Market B;280.57;0
+31.07;31.07;Carte X1234 Coffee Shop F;393.96;0
+1.08;1.08;Carte X1234 Telecom Provider E;367.32;0
+1.08;1.08;Carte X1234 Electronics Store G;314.97;0
+2.08;2.08;Carte X1234 Online Shop C;70.65;0
+2.08;2.08;Carte X1234 Coffee Shop F;298.50;0
+2.08;2.08;Carte X1234 Online Shop C;418.35;0
+3.08;3.08;Virement Vir Inst vers Contact B;217.50;0
+3.08;3.08;Versement Agency Deposit;323.29;0
+4.08;4.08;Virement Web Contact C;33.29;0
+5.08;5.08;Carte X1234 Telecom Provider E;375.99;0
+5.08;5.08;Carte X1234 Electronics Store G;160.83;0
+5.08;5.08;Carte X1234 Coffee Shop F;253.44;0
+5.08;5.08;Carte X1234 Telecom Provider E;370.75;0
+5.08;5.08;Carte X1234 Electronics Store G;499.89;0
+5.08;5.08;Carte X1234 Transport Ticket H;449.15;0
+5.08;5.08;Carte X1234 Retail Store A;391.91;0
+5.08;5.08;Carte X1234 Telecom Provider E;225.98;0
+5.08;5.08;Carte X1234 Electronics Store G;301.35;0
+5.08;5.08;Carte X1234 Telecom Provider E;282.27;0
+5.08;5.08;Virement Vir Inst vers Contact B;459.61;0
+5.08;5.08;Virement Vir Inst de Contact A;347.30;0
+5.08;5.08;Virement Web Contact C;414.21;0
+6.08;6.08;Carte X1234 Transport Ticket H;376.34;0
+6.08;6.08;Carte X1234 Grocery Market B;33.87;0
+6.08;6.08;Carte X1234 Transport Ticket H;121.93;0
+6.08;6.08;Prlv Telecom Provider Mandat;306.84;0
+;;Total des opérations;496.25;373.76
+7.08;7.08;Carte X1234 Coffee Shop F;421.40;0
+7.08;7.08;Carte X1234 Electronics Store G;204.58;0
+7.08;7.08;Versement Agency Deposit;86.27;0
+8.08;8.08;Carte X1234 Online Shop C;449.04;0
+8.08;8.08;Carte X1234 Grocery Market B;209.48;0
+8.08;8.08;Carte X1234 Telecom Provider E;91.47;0
+9.08;9.08;Carte X1234 Telecom Provider E;416.20;0
+9.08;9.08;Carte X1234 Grocery Market B;28.15;0
+12.08;12.08;Carte X1234 Electronics Store G;178.83;0
+12.08;12.08;Carte X1234 Coffee Shop F;114.18;0
+12.08;12.08;Carte X1234 Transport Ticket H;169.48;0
+12.08;12.08;Carte X1234 Telecom Provider E;452.09;0
+12.08;12.08;Carte X1234 Transport Ticket H;317.91;0
+13.08;13.08;Carte X1234 Retail Store A;385.23;0
+13.08;13.08;Carte X1234 Telecom Provider E;330.30;0
+14.08;14.08;Carte X1234 Retail Store A;391.19;0
+14.08;14.08;Carte X1234 Electronics Store G;344.12;0
+14.08;14.08;Carte X1234 Transport Ticket H;350.19;0
+14.08;14.08;Carte X1234 Online Shop C;297.81;0
+16.08;16.08;Carte X1234 Telecom Provider E;267.45;0
+16.08;16.08;Carte X1234 Pharmacy D;466.81;0
+16.08;16.08;Carte X1234 Coffee Shop F;105.02;0
+16.08;16.08;Carte X1234 Coffee Shop F;187.16;0
+16.08;16.08;Carte X1234 Grocery Market B;326.13;0
+16.08;16.08;Carte X1234 Retail Store A;385.49;0
+16.08;16.08;Prlv Utility Provider Mandat;474.65;0
+19.08;19.08;Carte X1234 Telecom Provider E;295.41;0
+19.08;19.08;Carte X1234 Online Shop C;235.20;0
+19.08;19.08;Carte X1234 Pharmacy D;436.64;0
+19.08;19.08;Carte X1234 Online Shop C;433.75;0
+19.08;19.08;Carte X1234 Online Shop C;215.62;0
+19.08;19.08;Carte X1234 Coffee Shop F;353.95;0
+19.08;20.08;Carte X1234 Retail Store A;182.22;0
+20.08;20.08;Carte X1234 Grocery Market B;447.39;0
+20.08;20.08;Virement Web Contact C;411.68;0
+21.08;21.08;Carte X1234 Transport Ticket H;79.61;0
+21.08;21.08;Carte X1234 Electronics Store G;116.88;0
+21.08;21.08;Carte X1234 Transport Ticket H;429.98;0
+22.08;22.08;** Frais Tenue de compte;423.27;0
+22.08;22.08;** Frais Tenue de compte;114.29;0
+22.08;22.08;Virement Vir Inst de Contact A;443.04;0
+23.08;23.08;Carte X1234 Retail Store A;205.54;0
+23.08;23.08;Prlv Utility Provider Mandat;497.08;0
+23.08;23.08;Carte X1234 Pharmacy D;96.84;0
+23.08;23.08;Carte X1234 Online Shop C;449.93;0
+24.08;24.08;Virement Web Contact C;356.41;0
+28.08;28.08;Virement Vir Inst de Contact A;96.87;0
+29.08;29.08;Carte X1234 Coffee Shop F;200.77;0
+30.08;30.08;Versement Agency Deposit;439.85;0
+30.08;30.08;Virement Web Contact C;102.37;0
+30.08;30.08;Virement Vir Inst vers Contact B;436.46;0
+30.08;30.08;Virement Vir Inst de Contact A;232.51;0
+3.09;3.09;Virement Vir Inst vers Contact B;87.48;0
+4.09;4.09;Carte X1234 Retail Store A;134.07;0
+4.09;4.09;Virement Web Contact C;68.74;0
+6.09;6.09;** Frais Tenue de compte;103.67;0
+;;Total des opérations;200.59;267.01
+9.09;9.09;Carte X1234 Telecom Provider E;17.04;0
+11.09;11.09;Carte X1234 Transport Ticket H;458.14;0
+12.09;12.09;Carte X1234 Telecom Provider E;114.47;0
+16.09;16.09;Carte X1234 Electronics Store G;60.18;0
+19.09;19.09;Carte X1234 Coffee Shop F;102.75;0
+19.09;19.09;Carte X1234 Electronics Store G;42.51;0
+19.09;19.09;Virement Vir Inst vers Contact B;399.24;0
+19.09;19.09;Virement Web Contact C;193.95;0
+19.09;19.09;Versement Agency Deposit;476.87;0
+20.09;20.09;Carte X1234 Pharmacy D;458.53;0
+21.09;21.09;Virement Vir Inst vers Contact B;84.33;0
+22.09;22.09;Virement Vir Inst de Contact A;41.89;0
+23.09;23.09;Carte X1234 Pharmacy D;427.42;0
+23.09;23.09;Carte X1234 Retail Store A;216.81;0
+23.09;23.09;Carte X1234 Transport Ticket H;331.72;0
+23.09;23.09;** Frais Tenue de compte;42.02;0
+23.09;23.09;Prlv Telecom Provider Mandat;89.32;0
+24.09;24.09;Carte X1234 Transport Ticket H;490.67;0
+25.09;25.09;Carte X1234 Online Shop C;187.34;0
+25.09;25.09;Carte X1234 Retail Store A;15.98;0
+25.09;25.09;Carte X1234 Transport Ticket H;159.92;0
+25.09;25.09;Carte X1234 Electronics Store G;120.26;0
+25.09;25.09;Carte X1234 Grocery Market B;499.91;0
+26.09;26.09;Carte X1234 Electronics Store G;151.40;0
+26.09;26.09;Carte X1234 Coffee Shop F;405.74;0
+26.09;26.09;Carte X1234 Online Shop C;53.88;0
+26.09;26.09;Carte X1234 Transport Ticket H;117.04;0
+26.09;26.09;Carte X1234 Transport Ticket H;480.35;0
+27.09;27.09;Carte X1234 Retail Store A;442.44;0
+27.09;27.09;Carte X1234 Transport Ticket H;407.28;0
+27.09;27.09;Versement Agency Deposit;11.03;0
+30.09;30.09;Carte X1234 Telecom Provider E;51.94;0
+30.09;30.09;Carte X1234 Pharmacy D;75.12;0
+30.09;30.09;Carte X1234 Grocery Market B;115.06;0
+30.09;30.09;Virement Web Contact C;248.81;0
+2.1;2.1;Virement Vir Inst vers Contact B;384.55;0
+3.1;3.1;Versement Agency Deposit;322.52;0
+7.1;7.1;Prlv Telecom Provider Mandat;251.18;0
+7.05;7.05;** Frais Tenue de compte;363.11;0
+10.05;10.05;Carte X1234 Electronics Store G;290.24;0
+10.05;10.05;Carte X1234 Electronics Store G;457.96;0
+10.05;10.05;Carte X1234 Transport Ticket H;360.37;0
+10.05;10.05;Carte X1234 Pharmacy D;405.71;0
+12.05;12.05;Virement Vir Inst vers Contact B;451.75;0
+13.05;13.05;Carte X1234 Online Shop C;30.41;0
+15.05;15.05;Carte X1234 Transport Ticket H;31.29;0
+15.05;15.05;Carte X1234 Retail Store A;194.86;0
+16.05;16.05;Carte X1234 Pharmacy D;486.54;0
+17.05;17.05;Prlv Telecom Provider Mandat;304.70;0
+17.05;17.05;Virement Vir Inst de Contact A;176.88;0
+21.05;21.05;Carte X1234 Pharmacy D;231.43;0
+21.05;21.05;Carte X1234 Telecom Provider E;43.16;0
+21.05;21.05;Carte X1234 Coffee Shop F;312.30;0
+22.05;22.05;Carte X1234 Telecom Provider E;407.60;0
+22.05;22.05;Carte X1234 Coffee Shop F;431.31;0
+22.05;22.05;Virement Vir Inst vers Contact B;68.70;0
+27.05;27.05;Carte X1234 Online Shop C;257.46;0
+27.05;27.05;Carte X1234 Grocery Market B;212.91;0
+27.05;27.05;Carte X1234 Pharmacy D;437.01;0
+27.05;27.05;Carte X1234 Online Shop C;51.97;0
+27.05;27.05;Carte X1234 Telecom Provider E;7.63;0
+28.05;28.05;Carte X1234 Pharmacy D;1.75;0
+28.05;28.05;Carte X1234 Coffee Shop F;15.77;0
+29.05;29.05;Carte X1234 Coffee Shop F;48.89;0
+30.05;30.05;Carte X1234 Transport Ticket H;487.99;0
+30.05;30.05;Carte X1234 Retail Store A;147.85;0
+3.06;3.06;Carte X1234 Coffee Shop F;241.89;0
+3.06;3.06;Carte X1234 Coffee Shop F;256.27;0
+3.06;3.06;Carte X1234 Transport Ticket H;427.53;0
+3.06;3.06;Carte X1234 Coffee Shop F;51.76;0
+3.06;3.06;Carte X1234 Electronics Store G;375.34;0
+3.06;3.06;Carte X1234 Retail Store A;442.62;0
+3.06;3.06;Virement Vir Inst de Contact A;223.40;0
+4.06;4.06;Carte X1234 Pharmacy D;406.54;0
+4.06;4.06;Carte X1234 Transport Ticket H;203.43;0
+6.06;6.06;Prlv Telecom Provider Mandat;22.61;0
+;;Nouveau solde débiteur au 06.06.2024;22.40;0
+7.03;7.03;Carte X1234 Online Shop C;233.75;0
+7.03;7.03;Carte X1234 Coffee Shop F;158.50;0
+8.03;8.03;Carte X1234 Transport Ticket H;84.89;0
+8.03;8.03;Carte X1234 Online Shop C;66.91;0
+8.03;8.03;Prlv Telecom Provider Mandat;481.40;0
+10.03;10.03;Virement Vir Inst de Contact A;422.74;0
+11.03;11.03;Carte X1234 Pharmacy D;453.81;0
+11.03;11.03;Carte X1234 Telecom Provider E;194.50;0
+11.03;11.03;Carte X1234 Online Shop C;219.36;0
+11.03;11.03;Carte X1234 Online Shop C;94.72;0
+11.03;11.03;Carte X1234 Coffee Shop F;271.30;0
+12.03;13.03;Carte X1234 Online Shop C;457.43;0
+14.03;14.03;Carte X1234 Coffee Shop F;184.95;0
+15.03;15.03;** Frais Tenue de compte;370.98;0
+18.03;18.03;Versement Agency Deposit;149.33;0
+22.03;22.03;Carte X1234 Transport Ticket H;445.03;0
+25.03;25.03;Carte X1234 Grocery Market B;174.70;0
+25.03;25.03;Carte X1234 Online Shop C;384.97;0
+25.03;25.03;Carte X1234 Online Shop C;92.18;0
+25.03;25.03;Carte X1234 Online Shop C;240.08;0
+29.03;2.04;Carte X1234 Telecom Provider E;349.79;0
+29.03;2.04;Carte X1234 Coffee Shop F;286.63;0
+29.03;2.04;Carte X1234 Telecom Provider E;455.34;0
+30.03;30.03;Virement Web Contact C;466.12;0
+31.03;31.03;Virement Vir Inst vers Contact B;481.98;0
+2.04;2.04;Carte X1234 Pharmacy D;355.85;0
+2.04;2.04;Carte X1234 Coffee Shop F;100.39;0
+2.04;2.04;Carte X1234 Retail Store A;461.55;0
+2.04;2.04;Carte X1234 Online Shop C;126.50;0
+2.04;2.04;Carte X1234 Coffee Shop F;187.02;0
+3.04;3.04;Virement Web Contact C;312.14;0
+4.04;4.04;Carte X1234 Electronics Store G;445.61;0
+7.04;7.04;Versement Agency Deposit;464.22;0
+8.04;8.04;Carte X1234 Pharmacy D;134.41;0
+8.04;8.04;Carte X1234 Online Shop C;440.91;0
+8.04;8.04;Carte X1234 Coffee Shop F;52.50;0
+8.04;8.04;** Frais Tenue de compte;389.36;0
+9.01;9.01;Carte X1234 Retail Store A;73.89;0
+9.01;9.01;Carte X1234 Coffee Shop F;264.27;0
+10.01;10.01;Carte X1234 Telecom Provider E;94.60;0
+10.01;10.01;Carte X1234 Online Shop C;481.63;0
+10.01;10.01;Carte X1234 Electronics Store G;291.75;0
+10.01;10.01;Virement Web Contact C;418.64;0
+10.01;10.01;Virement Vir Inst de Contact A;414.28;0
+11.01;11.01;Carte X1234 Online Shop C;17.71;0
+11.01;11.01;Carte X1234 Retail Store A;335.08;0
+11.01;11.01;Carte X1234 Coffee Shop F;254.83;0
+11.01;12.01;Prlv Telecom Provider Mandat;338.09;0
+12.01;12.01;Carte X1234 Electronics Store G;62.54;0
+12.01;12.01;Carte X1234 Pharmacy D;110.22;0
+15.01;15.01;Carte X1234 Online Shop C;335.22;0
+15.01;15.01;Carte X1234 Grocery Market B;188.82;0
+15.01;15.01;Carte X1234 Telecom Provider E;380.88;0
+15.01;15.01;Carte X1234 Grocery Market B;59.39;0
+16.01;16.01;Carte X1234 Coffee Shop F;186.41;0
+16.01;16.01;Carte X1234 Pharmacy D;186.65;0
+17.01;17.01;Carte X1234 Electronics Store G;383.41;0
+18.01;18.01;Carte X1234 Telecom Provider E;376.26;0
+19.01;19.01;Virement Vir Inst vers Contact B;45.94;0
+22.01;22.01;Carte X1234 Grocery Market B;311.69;0
+22.01;22.01;Carte X1234 Online Shop C;364.19;0
+22.01;22.01;Carte X1234 Electronics Store G;175.95;0
+22.01;22.01;Carte X1234 Grocery Market B;212.59;0
+23.01;23.01;Carte X1234 Grocery Market B;414.02;0
+23.01;23.01;Carte X1234 Retail Store A;75.02;0
+23.01;23.01;Carte X1234 Transport Ticket H;478.51;0
+26.01;29.01;Carte X1234 Grocery Market B;323.06;0
+26.01;26.01;Carte X1234 Retail Store A;335.38;0
+26.01;26.01;Carte X1234 Online Shop C;3.85;0
+26.01;26.01;Carte X1234 Online Shop C;212.15;0
+29.01;29.01;Carte X1234 Retail Store A;304.91;0
+29.01;29.01;Carte X1234 Grocery Market B;456.10;0
+29.01;29.01;Carte X1234 Pharmacy D;471.41;0
+29.01;29.01;Carte X1234 Pharmacy D;408.17;0
+30.01;30.01;Carte X1234 Coffee Shop F;471.68;0
+30.01;30.01;Carte X1234 Pharmacy D;190.26;0
+30.01;30.01;Versement Agency Deposit;243.36;0
+30.01;30.01;Virement Web Contact C;106.84;0
+30.01;30.01;Virement Web Contact C;191.37;0
+30.01;30.01;Versement Agency Deposit;202.16;0
+30.01;30.01;Virement Vir Inst de Contact A;3.18;0
+31.01;31.01;Carte X1234 Retail Store A;330.07;0
+31.01;31.01;Carte X1234 Grocery Market B;336.08;0
+31.01;31.01;Carte X1234 Pharmacy D;42.11;0
+31.01;31.01;Carte X1234 Telecom Provider E;84.33;0
+1.02;1.02;Carte X1234 Electronics Store G;375.92;0
+2.02;2.02;Carte X1234 Online Shop C;118.06;0
+2.02;2.02;Carte X1234 Transport Ticket H;24.20;0
+2.02;5.02;Carte X1234 Coffee Shop F;279.75;0
+5.02;5.02;Carte X1234 Grocery Market B;205.70;0
+5.02;5.02;Carte X1234 Coffee Shop F;3.55;0
+5.02;5.02;Virement Web Contact C;96.90;0
+6.02;6.02;Carte X1234 Pharmacy D;369.01;0
+6.02;6.02;Carte X1234 Retail Store A;362.34;0
+6.02;6.02;Carte X1234 Grocery Market B;64.83;0
+6.02;6.02;** Frais Tenue de compte;319.41;0
+;;Ancien solde débiteur au 06.06.2024;83.24;0
+14.06;14.06;Versement Agency Deposit;63.30;0
+14.06;14.06;Virement Vir Inst vers Contact B;416.78;0
+17.06;17.06;Carte X1234 Transport Ticket H;237.35;0
+17.06;17.06;Carte X1234 Coffee Shop F;127.19;0
+17.06;17.06;Carte X1234 Electronics Store G;331.07;0
+17.06;17.06;Prlv Utility Provider Mandat;425.40;0
+17.06;17.06;Virement Web Contact C;379.08;0
+18.06;18.06;Carte X1234 Retail Store A;386.10;0
+18.06;18.06;Carte X1234 Transport Ticket H;436.92;0
+18.06;18.06;Carte X1234 Electronics Store G;375.34;0
+19.06;19.06;Carte X1234 Grocery Market B;371.09;0
+19.06;19.06;Carte X1234 Coffee Shop F;440.21;0
+19.06;19.06;Carte X1234 Grocery Market B;131.43;0
+20.06;20.06;Carte X1234 Telecom Provider E;466.31;0
+20.06;20.06;Carte X1234 Pharmacy D;133.20;0
+21.06;21.06;Carte X1234 Retail Store A;34.50;0
+21.06;21.06;Carte X1234 Retail Store A;463.26;0
+22.06;22.06;Versement Agency Deposit;156.04;0
+23.06;23.06;Virement Vir Inst vers Contact B;402.89;0
+24.06;24.06;Carte X1234 Coffee Shop F;92.97;0
+24.06;24.06;Carte X1234 Online Shop C;14.02;0
+24.06;24.06;Carte X1234 Coffee Shop F;244.89;0
+24.06;24.06;Carte X1234 Pharmacy D;336.37;0
+24.06;24.06;Carte X1234 Grocery Market B;83.14;0
+24.06;24.06;Carte X1234 Pharmacy D;225.52;0
+24.06;24.06;Carte X1234 Electronics Store G;195.61;0
+24.06;24.06;Carte X1234 Coffee Shop F;10.63;0
+24.06;24.06;Carte X1234 Pharmacy D;51.62;0
+24.06;24.06;Carte X1234 Retail Store A;120.70;0
+25.06;25.06;Carte X1234 Coffee Shop F;110.91;0
+25.06;25.06;Carte X1234 Transport Ticket H;26.77;0
+25.06;25.06;Carte X1234 Pharmacy D;341.65;0
+25.06;25.06;Carte X1234 Grocery Market B;465.97;0
+25.06;25.06;Carte X1234 Online Shop C;388.53;0
+26.06;26.06;Carte X1234 Grocery Market B;17.67;0
+26.06;26.06;Carte X1234 Pharmacy D;441.52;0
+26.06;26.06;Carte X1234 Retail Store A;367.43;0
+26.06;26.06;Carte X1234 Telecom Provider E;71.22;0
+27.06;27.06;Carte X1234 Online Shop C;30.94;0
+27.06;27.06;Carte X1234 Retail Store A;404.45;0
+28.06;28.06;Carte X1234 Transport Ticket H;396.98;0
+1.07;1.07;Carte X1234 Transport Ticket H;107.70;0
+1.07;1.07;Carte X1234 Telecom Provider E;369.35;0
+1.07;1.07;Carte X1234 Grocery Market B;83.12;0
+1.07;1.07;Carte X1234 Online Shop C;487.97;0
+1.07;1.07;Carte X1234 Online Shop C;438.71;0
+1.07;1.07;Carte X1234 Electronics Store G;334.01;0
+1.07;1.07;Carte X1234 Online Shop C;232.52;0
+1.07;1.07;Carte X1234 Coffee Shop F;376.28;0
+2.07;2.07;Carte X1234 Pharmacy D;42.30;0
+3.07;3.07;Carte X1234 Retail Store A;370.40;0
+3.07;3.07;Carte X1234 Pharmacy D;460.20;0
+4.07;5.07;Carte X1234 Electronics Store G;419.58;0
+4.07;4.07;Carte X1234 Transport Ticket H;354.66;0
+4.07;4.07;Carte X1234 Coffee Shop F;120.84;0
+4.07;4.07;Virement Vir Inst de Contact A;2.92;0
+6.07;6.07;Virement Vir Inst de Contact A;409.94;0
+8.07;8.07;Carte X1234 Electronics Store G;223.46;0
+8.07;8.07;Carte X1234 Transport Ticket H;132.49;0
+8.07;8.07;Prlv Telecom Provider Mandat;120.20;0
+7.02;7.02;Carte X1234 Electronics Store G;280.41;0
+7.02;7.02;Virement Vir Inst vers Contact B;27.58;0
+7.02;7.02;Virement Vir Inst vers Contact B;104.64;0
+8.02;8.02;Carte X1234 Telecom Provider E;180.02;0
+8.02;8.02;Carte X1234 Online Shop C;218.91;0
+8.02;8.02;Carte X1234 Electronics Store G;231.61;0
+9.02;9.02;Carte X1234 Telecom Provider E;133.98;0
+9.02;9.02;Virement Vir Inst de Contact A;172.15;0
+12.02;12.02;Carte X1234 Grocery Market B;461.56;0
+12.02;12.02;Carte X1234 Grocery Market B;331.55;0
+12.02;12.02;Carte X1234 Retail Store A;274.84;0
+12.02;12.02;Carte X1234 Transport Ticket H;390.46;0
+12.02;12.02;Carte X1234 Pharmacy D;45.27;0
+13.02;13.02;Carte X1234 Transport Ticket H;485.06;0
+13.02;13.02;Carte X1234 Electronics Store G;174.21;0
+14.02;14.02;Carte X1234 Pharmacy D;13.04;0
+14.02;14.02;Carte X1234 Online Shop C;218.41;0
+15.02;15.02;Carte X1234 Transport Ticket H;5.04;0
+15.02;15.02;Carte X1234 Online Shop C;111.89;0
+15.02;15.02;Versement Agency Deposit;412.83;0
+16.02;16.02;Carte X1234 Pharmacy D;164.04;0
+16.02;16.02;Prlv Telecom Provider Mandat;126.83;0
+17.02;17.02;Versement Agency Deposit;417.51;0
+19.02;19.02;Carte X1234 Online Shop C;279.53;0
+19.02;19.02;Carte X1234 Coffee Shop F;205.32;0
+19.02;19.02;Carte X1234 Online Shop C;300.94;0
+19.02;19.02;Carte X1234 Retail Store A;353.63;0
+20.02;20.02;Carte X1234 Telecom Provider E;202.82;0
+20.02;20.02;Carte X1234 Online Shop C;463.31;0
+20.02;20.02;Carte X1234 Coffee Shop F;173.85;0
+21.02;21.02;Carte X1234 Electronics Store G;269.43;0
+21.02;21.02;Carte X1234 Telecom Provider E;472.91;0
+21.02;21.02;Versement Agency Deposit;12.66;0
+22.02;22.02;Carte X1234 Electronics Store G;254.55;0
+22.02;22.02;Carte X1234 Telecom Provider E;480.94;0
+22.02;22.02;Virement Web Contact C;446.50;0
+23.02;23.02;Carte X1234 Online Shop C;142.84;0
+23.02;23.02;Virement Vir Inst de Contact A;213.78;0
+24.02;24.02;Versement Agency Deposit;362.22;0
+26.02;26.02;Carte X1234 Retail Store A;434.30;0
+26.02;26.02;Carte X1234 Pharmacy D;117.19;0
+26.02;26.02;Carte X1234 Transport Ticket H;412.46;0
+26.02;26.02;Virement Vir Inst vers Contact B;463.28;0
+26.02;26.02;Virement Vir Inst vers Contact B;33.87;0
+26.02;26.02;Virement Web Contact C;72.27;0
+27.02;27.02;Carte X1234 Grocery Market B;419.84;0
+27.02;28.02;Carte X1234 Retail Store A;410.12;0
+27.02;27.02;Carte X1234 Transport Ticket H;176.04;0
+27.02;27.02;Carte X1234 Telecom Provider E;384.07;0
+27.02;28.02;Carte X1234 Grocery Market B;427.68;0
+28.02;28.02;Carte X1234 Coffee Shop F;487.11;0
+28.02;28.02;Virement Vir Inst vers Contact B;141.25;0
+28.02;28.02;Virement Vir Inst vers Contact B;46.61;0
+29.02;1.03;Carte X1234 Grocery Market B;361.40;0
+29.02;29.02;Carte X1234 Coffee Shop F;48.31;0
+29.02;1.03;Carte X1234 Telecom Provider E;229.38;0
+29.02;29.02;Versement Agency Deposit;77.16;0
+1.03;1.03;Carte X1234 Telecom Provider E;473.83;0
+1.03;1.03;Versement Agency Deposit;176.72;0
+4.03;4.03;Carte X1234 Retail Store A;381.98;0
+4.03;4.03;Carte X1234 Retail Store A;283.06;0
+4.03;4.03;Carte X1234 Retail Store A;22.29;0
+4.03;4.03;Carte X1234 Grocery Market B;370.23;0
+4.03;4.03;Carte X1234 Telecom Provider E;143.30;0
+4.03;4.03;Carte X1234 Grocery Market B;17.53;0
+5.03;5.03;Carte X1234 Grocery Market B;419.00;0
+5.03;5.03;Carte X1234 Telecom Provider E;157.86;0
+5.03;5.03;Carte X1234 Coffee Shop F;183.99;0
+6.03;6.03;Carte X1234 Telecom Provider E;148.43;0
+6.03;6.03;Carte X1234 Transport Ticket H;54.77;0
+7.12;7.12;Carte X1234 Transport Ticket H;482.46;0
+7.12;7.12;Carte X1234 Telecom Provider E;189.03;0
+7.12;7.12;** Frais Tenue de compte;107.23;0
+8.12;8.12;Carte X1234 Electronics Store G;91.97;0
+8.12;8.12;Virement Vir Inst de Contact A;109.18;0
+11.12;11.12;Carte X1234 Pharmacy D;482.88;0
+11.12;11.12;Carte X1234 Telecom Provider E;430.08;0
+11.12;11.12;Carte X1234 Telecom Provider E;399.89;0
+11.12;11.12;Carte X1234 Online Shop C;130.53;0
+11.12;11.12;Carte X1234 Retail Store A;92.91;0
+11.12;11.12;Carte X1234 Pharmacy D;474.02;0
+11.12;11.12;Carte X1234 Coffee Shop F;175.98;0
+12.12;12.12;Carte X1234 Retail Store A;237.70;0
+12.12;12.12;Carte X1234 Transport Ticket H;313.92;0
+12.12;12.12;Carte X1234 Pharmacy D;40.50;0
+12.12;12.12;Carte X1234 Coffee Shop F;280.50;0
+12.12;12.12;Carte X1234 Online Shop C;484.05;0
+12.12;12.12;Carte X1234 Transport Ticket H;73.18;0
+13.12;13.12;Carte X1234 Pharmacy D;375.96;0
+13.12;13.12;Carte X1234 Online Shop C;340.82;0
+13.12;13.12;Virement Web Contact C;125.98;0
+14.12;14.12;Carte X1234 Electronics Store G;149.87;0
+18.12;18.12;Carte X1234 Electronics Store G;474.38;0
+18.12;18.12;Carte X1234 Coffee Shop F;422.11;0
+18.12;18.12;Carte X1234 Electronics Store G;103.73;0
+18.12;18.12;Carte X1234 Electronics Store G;426.54;0
+18.12;18.12;Carte X1234 Online Shop C;271.72;0
+18.12;18.12;Carte X1234 Telecom Provider E;462.21;0
+18.12;18.12;Carte X1234 Electronics Store G;200.10;0
+18.12;18.12;Versement Agency Deposit;318.93;0
+19.12;19.12;Carte X1234 Online Shop C;205.20;0
+19.12;19.12;Carte X1234 Grocery Market B;135.92;0
+20.12;20.12;Carte X1234 Telecom Provider E;125.42;0
+20.12;20.12;Carte X1234 Coffee Shop F;302.63;0
+21.12;21.12;Carte X1234 Coffee Shop F;293.82;0
+22.12;22.12;Carte X1234 Coffee Shop F;455.63;0
+26.12;27.12;Carte X1234 Coffee Shop F;453.34;0
+26.12;27.12;Carte X1234 Transport Ticket H;167.08;0
+26.12;27.12;Carte X1234 Transport Ticket H;222.23;0
+27.12;27.12;Virement Vir Inst vers Contact B;414.84;0
+27.12;27.12;Versement Agency Deposit;489.05;0
+28.12;28.12;Virement Vir Inst de Contact A;226.44;0
+29.12;29.12;Carte X1234 Online Shop C;373.15;0
+29.12;29.12;Carte X1234 Online Shop C;459.24;0
+29.12;29.12;Carte X1234 Pharmacy D;117.56;0
+2.01;2.01;Carte X1234 Coffee Shop F;89.80;0
+2.01;2.01;Carte X1234 Transport Ticket H;248.00;0
+2.01;2.01;Carte X1234 Electronics Store G;62.84;0
+2.01;2.01;Carte X1234 Grocery Market B;242.94;0
+2.01;2.01;Carte X1234 Coffee Shop F;453.21;0
+2.01;2.01;Carte X1234 Retail Store A;469.78;0
+2.01;2.01;Carte X1234 Transport Ticket H;378.25;0
+2.01;2.01;Carte X1234 Electronics Store G;108.82;0
+2.01;2.01;Carte X1234 Online Shop C;434.54;0
+3.01;3.01;Carte X1234 Grocery Market B;417.47;0
+3.01;3.01;Carte X1234 Online Shop C;339.90;0
+3.01;3.01;Virement Vir Inst vers Contact B;49.48;0
+4.01;4.01;Carte X1234 Retail Store A;221.75;0
+4.01;4.01;Carte X1234 Electronics Store G;24.75;0
+5.01;5.01;Carte X1234 Transport Ticket H;362.34;0
+5.01;5.01;Virement Vir Inst vers Contact B;307.72;0
+6.01;6.01;Virement Vir Inst de Contact A;377.53;0
+6.01;6.01;Versement Agency Deposit;207.59;0
+8.01;8.01;Carte X1234 Online Shop C;57.59;0
+8.01;8.01;Carte X1234 Telecom Provider E;413.01;0
+8.01;8.01;Carte X1234 Pharmacy D;335.68;0
+8.01;8.01;Carte X1234 Telecom Provider E;80.87;0
+8.01;8.01;Carte X1234 Telecom Provider E;448.84;0
+8.01;8.01;Carte X1234 Electronics Store G;466.87;0
+8.01;8.01;Prlv Telecom Provider Mandat;114.55;0
+9.04;9.04;Carte X1234 Telecom Provider E;70.95;0
+11.04;12.04;Prlv Utility Provider Mandat;22.96;0
+12.04;12.04;Carte X1234 Retail Store A;376.66;0
+12.04;12.04;Carte X1234 Pharmacy D;179.96;0
+12.04;12.04;Virement Web Contact C;262.30;0
+12.04;12.04;Virement Vir Inst de Contact A;228.44;0
+15.04;15.04;** Frais Tenue de compte;128.01;0
+18.04;18.04;Virement Vir Inst vers Contact B;359.39;0
+19.04;19.04;Virement Vir Inst de Contact A;424.02;0
+19.04;19.04;Virement Vir Inst de Contact A;139.58;0
+21.04;21.04;Virement Vir Inst de Contact A;371.16;0
+21.04;21.04;Virement Web Contact C;480.32;0
+21.04;21.04;Virement Vir Inst de Contact A;298.61;0
+22.04;22.04;Carte X1234 Electronics Store G;424.78;0
+22.04;22.04;Carte X1234 Grocery Market B;401.15;0
+22.04;22.04;Carte X1234 Telecom Provider E;313.87;0
+27.04;27.04;Virement Vir Inst de Contact A;326.57;0
+30.04;30.04;Carte X1234 Pharmacy D;91.17;0
+30.04;30.04;Versement Agency Deposit;22.38;0
+1.05;1.05;Virement Vir Inst de Contact A;75.09;0
+3.05;3.05;Virement Web Contact C;232.29;0
+3.05;3.05;Virement Vir Inst vers Contact B;253.55;0
+6.05;6.05;Carte X1234 Coffee Shop F;474.94;0
+11.1;12.1;Prlv Utility Provider Mandat;485.18;0
+17.1;17.1;Virement Web Contact C;374.04;0
+17.1;17.1;Virement Web Contact C;54.78;0
+21.1;21.1;Carte X1234 Grocery Market B;153.88;0
+21.1;21.1;Carte X1234 Electronics Store G;379.20;0
+21.1;21.1;Carte X1234 Retail Store A;171.97;0
+21.1;21.1;Versement Agency Deposit;358.94;0
+22.1;22.1;Carte X1234 Transport Ticket H;491.43;0
+22.1;22.1;Prlv Utility Provider Mandat;161.88;0
+22.1;22.1;** Frais Tenue de compte;91.75;0
+22.1;22.1;Versement Agency Deposit;439.97;0
+29.1;29.1;Carte X1234 Pharmacy D;368.39;0
+31.1;31.1;Carte X1234 Grocery Market B;161.74;0
+31.1;31.1;Carte X1234 Grocery Market B;408.28;0
+31.1;1.11;Carte X1234 Online Shop C;448.23;0
+31.1;31.1;Versement Agency Deposit;334.13;0
+4.11;4.11;Carte X1234 Pharmacy D;300.94;0
+4.11;4.11;Carte X1234 Pharmacy D;230.11;0
+4.11;4.11;Virement Web Contact C;13.99;0
+5.11;5.11;Virement Vir Inst vers Contact B;292.54;0
+6.11;6.11;** Frais Tenue de compte;73.17;0
